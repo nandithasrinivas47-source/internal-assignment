@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Course Registration Form</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="box"><h1>Course Registration</h1>
+<form id="regForm" action="process.php" method="POST" novalidate>
+<label>Full Name</label><input type="text" name="name" id="name"><div class="err" id="e_name"></div>
+<label>Email</label><input type="email" name="email" id="email"><div class="err" id="e_email"></div>
+<label>Phone</label><input type="tel" name="phone" id="phone" placeholder="10-digit number"><div class="err" id="e_phone"></div>
+<label>Date of Birth</label><input type="date" name="dob" id="dob"><div class="err" id="e_dob"></div>
+<label>Gender</label><div class="inline"><input type="radio" name="gender" value="Male"> <label>Male</label><input type="radio" name="gender" value="Female"> <label>Female</label><input type="radio" name="gender" value="Other"> <label>Other</label></div><div class="err" id="e_gender"></div>
+<label>Course</label><select name="course" id="course"><option value="">-- Select --</option><option>B.Sc. Computer Science</option><option>BCA</option><option>B.Tech</option><option>MCA</option></select><div class="err" id="e_course"></div>
+<label>Skills</label><div class="inline"><input type="checkbox" name="skills[]" value="HTML"> <label>HTML</label><input type="checkbox" name="skills[]" value="CSS"> <label>CSS</label><input type="checkbox" name="skills[]" value="JavaScript"> <label>JavaScript</label><input type="checkbox" name="skills[]" value="PHP"> <label>PHP</label></div>
+<label>Address</label><textarea name="address" id="address" rows="3"></textarea><div class="err" id="e_address"></div>
+<button type="submit">Submit</button> <button type="reset" style="background:#64748b">Reset</button>
+</form></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="script.js"></script></body></html>
