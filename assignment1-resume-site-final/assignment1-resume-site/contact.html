@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Nanditha K S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Bio-data</a>
+    <a href="resume.html">Resume</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html" class="active" aria-current="page">Contact</a>
+    <button id="themeBtn" type="button" aria-label="Toggle dark and light theme">Dark/Light</button>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Contact Me</h1>
+      <p>You can use the form below to prepare a message.</p>
+      <form id="contactForm" novalidate>
+        <label for="cname">Your name</label>
+        <input id="cname" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+
+        <label for="cemail">Your email</label>
+        <input id="cemail" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+
+        <label for="cmsg">Message</label>
+        <textarea id="cmsg" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+        <button class="btn" type="submit">Submit</button>
+        <p id="cresult" role="status" aria-live="polite"></p>
+      </form>
+      <p class="muted">Note: This form currently performs browser-side validation only. It does not send an email or store messages on a server.</p>
+      <p>Email: <a href="mailto:nandithasrinivas47@gmail.com">nandithasrinivas47@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 NANDITHA K S</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
